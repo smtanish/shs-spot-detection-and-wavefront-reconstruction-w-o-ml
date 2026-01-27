@@ -3,10 +3,6 @@ from scipy.spatial.distance import cdist
 
 
 def build_reference_grid(centroids, neighbor_factor=1.5):
-    """
-    Build a canonical reference grid from strict IP spots.
-    Only removes grossly isolated outliers.
-    """
 
     pts = np.asarray(centroids)
     if len(pts) < 4:
